@@ -44,3 +44,24 @@ GitHub: https://github.com/ushirkrushna70
 ---
 
 This repository is maintained for educational purposes as part of the AI Engineering Residency assignment.
+
+## Git Workflow
+
+This repository follows a structured Git workflow:
+
+1. Create a main repository.
+2. Create a separate feature branch.
+3. Make changes to project documentation.
+4. Commit changes with meaningful messages.
+5. Push changes to GitHub.
+6. Create a Pull Request.
+7. Merge the feature branch into the main branch.
+
+## Future Learning Plan
+
+- Strengthen Java programming skills.
+- Improve problem-solving abilities.
+- Learn advanced Git and GitHub concepts.
+- Explore Artificial Intelligence and Machine Learning.
+- Build practical software engineering projects.
+- 
