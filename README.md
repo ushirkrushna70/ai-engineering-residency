@@ -56,4 +56,12 @@ This repository follows a structured Git workflow:
 5. Push changes to GitHub.
 6. Create a Pull Request.
 7. Merge the feature branch into the main branch.
-8. 
+
+## Future Learning Plan
+
+- Strengthen Java programming skills.
+- Improve problem-solving abilities.
+- Learn advanced Git and GitHub concepts.
+- Explore Artificial Intelligence and Machine Learning.
+- Build practical software engineering projects.
+- 
